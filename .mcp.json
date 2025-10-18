@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "exa": {
+      "command": "curl",
+      "args": [
+        "-H", "Authorization: Bearer 0fe2eaef-6fbb-4be9-8ed9-3ec199a0029b",
+        "-s", "https://server.smithery.ai/exa/mcp"
+      ]
+    }
+  }
+}

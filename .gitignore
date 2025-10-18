@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+._*
+
+# Office documents
+*.docx
+*.pptx
+*.xlsx
+
+# HTML files and associated folders
+*.html
+*_files/
+
+# Cache directories
+缓存/
+
+# Temporary files
+*~
+.tmp/
+
+# Node modules (if any)
+node_modules/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
